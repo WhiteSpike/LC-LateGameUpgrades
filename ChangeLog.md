@@ -6,6 +6,7 @@
 - Changed the audio source used for samples from Hunter upgrade's rolloff mode from logarithmic to linear, making it easier to hear the samples.
     - This change won't affect the samples introduced through the API, only the samples that LGU provides.
 - Fixed the sale generation for Better Scanner always being 100%.
+- Fixed Hunter default configuration not matching between prices and sample tiers, leading to forest giant samples not dropping at max level.
 
 </details>
 
